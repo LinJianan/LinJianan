@@ -68,9 +68,9 @@ Papers are provided as PDFs, with most also available on arXiv. In accordance wi
   with [Hau Chan](http://cse.unl.edu/~hchan/), [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage), and Yanxi Xie (谢妍曦)  
   *In [JAIR 2026](https://www.jair.org/index.php/jair)* (Not published, journal version with extension of C3) -->
 
-<!-- *J2*. *Hotelling-Downs with Facility Synergy: The Mall Effect*  
+*J2*. *Hotelling-Downs with Facility Synergy: The Mall Effect*  
   with [Elliot Anshelevich](https://sites.google.com/view/elliot-anshelevich) and [Noah Prisament](https://noahprisament.com/)  
-  *In [TEAC 2026](https://dl.acm.org/journal/teac)* (Not published, journal version of C6) -->
+  *In [TEAC 2026](https://dl.acm.org/journal/teac)* (Not published, journal version of C6)
 
 *J1*. *[Strategyproof Facility Location with Prediction: Minimizing the Maximum Cost](https://arxiv.org/abs/2509.00439v2)*  
 with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)  
@@ -118,23 +118,32 @@ with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https
 
 #### Manuscripts
 
-*M7*. *[Strategyproof Mechanisms for Connecting Impassable Regions](https://arxiv.org/abs/2609.08488)*  
+*M10*. *[A 3.7321-Competitive Algorithm for Matroid Secretary](https://arxiv.org/abs/2609.17782)*  
 with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)
 
-*M6*. *[Sequential Phragm\'en Guarantees 2-Approximate Core Stability](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7435181)*  
+*M9*. *[Consistency-Robustness Tradeoffs for Strategyproof Scheduling with Predictions](https://arxiv.org/abs/2609.14088)*  
+with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)
+
+*M8*. *[Learning-Augmented Strategyproof Facility Location in $\mathbb{R}^d$ with $\ell_p$ Distances](https://arxiv.org/abs/2609.12829)*  
+with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)
+
+*M7*. *[A Randomized $\frac32$-Approximation for Strategic Facility Location on a Circle](https://arxiv.org/abs/2609.12792)*  
+with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)
+
+*M6*. *[Strategyproof Mechanisms for Connecting Impassable Regions](https://arxiv.org/abs/2609.08488)*  
+with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)
+
+*M5*. *[Sequential Phragm\'en Guarantees 2-Approximate Core Stability](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7435181)*  
 with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage) (waiting for Arxiv)
 
-*M5*. *[Randomized Strategyproof Facility Location: Two Facilities and Beyond](https://arxiv.org/abs/2608.22484)*  
+*M4*. *[Randomized Strategyproof Facility Location: Two Facilities and Beyond](https://arxiv.org/abs/2608.22484)*  
 with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)  
 
-*M4*. *[Improved Metric Distortion Bounds for Deterministic Weighted-Tournament Voting Rules](https://arxiv.org/abs/2608.15247)*  
+*M3*. *[Improved Metric Distortion Bounds for Deterministic Weighted-Tournament Voting Rules](https://arxiv.org/abs/2608.15247)*  
 with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)  
 
-*M3*. *[Mechanism Design for Locating a Bridge Between Regions with Prelocated Facilities](https://arxiv.org/abs/2607.04309)*  
+*M2*. *[Mechanism Design for Locating a Bridge Between Regions with Prelocated Facilities](https://arxiv.org/abs/2607.04309)*  
   Authors (non-alphabetical order): Genjie Qin, Chenhao Wang, Jianan Lin, Qizhi Fang, and Wenjing Liu  
-
-*M2*. *[Strategyproof Mechanisms for Euclidean Facility Location Problems under $L_p$-norm Social Cost](https://arxiv.org/abs/2606.08621)*  
-with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)  
 
 *M1*. *[Social Choice for Eliminating the Worst Candidate under Metric Preferences](https://github.com/LinJianan/A-Manuscript-of-Social-Choice)*  
   with [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)  
