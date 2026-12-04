@@ -64,19 +64,31 @@ Papers are provided as PDFs, with most also available on arXiv. In accordance wi
 
 #### Journals
 
-<!-- *J3*. *Strategyproof Mechanisms for Extending the Accessibility Range of Facilities*  
+*J3*. *Strategyproof Mechanisms for Extending the Accessibility Range of Facilities*  
   with [Hau Chan](http://cse.unl.edu/~hchan/), [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage), and Yanxi Xie (谢妍曦)  
-  *In [JAIR 2026](https://www.jair.org/index.php/jair)* (Not published, journal version with extension of C3) -->
+  *In [JAIR 2026](https://www.jair.org/index.php/jair)* (Not published, journal version with extension of C3)
 
 *J2*. *Hotelling-Downs with Facility Synergy: The Mall Effect*  
   with [Elliot Anshelevich](https://sites.google.com/view/elliot-anshelevich) and [Noah Prisament](https://noahprisament.com/)  
-  *In [TEAC 2026](https://dl.acm.org/journal/teac)* (Not published, journal version of C6)
+  *In [TEAC 2026](https://dl.acm.org/journal/teac)* (journal version with extension of C6)
 
 *J1*. *[Strategyproof Facility Location with Prediction: Minimizing the Maximum Cost](https://arxiv.org/abs/2509.00439v2)*  
 with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)  
 *In [JAAMAS 2026](https://link.springer.com/journal/10458)* (Journal version with extension of C5)
 
 #### Conferences
+
+*C13*. *Learning-Augmented Strategyproof Mechanisms for Hybrid and Obnoxious Facility Location Problems*  
+  with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)  
+  *In [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/)*
+
+*C12*. *Strategyproof Mechanisms for Extending Facility Accessibility under Group-Fair Objectives*  
+  with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)  
+  *In [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/)*
+
+*C11*. *Improved Strategyproof Mechanisms for the Envy Ratio in Facility Location*  
+  with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)  
+  *In [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/)*
 
 *C10*. *Learning-Augmented Mechanism Design for Facility Location under $L_p$-Norm Social Costs*  
   with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)  
@@ -122,8 +134,14 @@ with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https
 
 #### Manuscripts
 
+*M11*. *[An Improved Lower Bound for Randomized Online Scheduling](https://arxiv.org/abs/2611.38209)*  
+  Single author
+
+*M10*. *[Optimality and Impossibility in Multidimensional Strategyproof Facility Location](https://arxiv.org/abs/2610.36613)*  
+  Single author
+
 *M9*. *[A 3.1462-Competitive Algorithm for Matroid Secretary](https://arxiv.org/abs/2609.17782)*  
-with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)
+with [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)
 
 *M8*. *[Consistency-Robustness Tradeoffs for Strategyproof Scheduling with Predictions](https://arxiv.org/abs/2609.14088)*  
 with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)
@@ -137,14 +155,14 @@ with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https
 *M5*. *[Strategyproof Mechanisms for Connecting Impassable Regions](https://arxiv.org/abs/2609.08488)*  
 with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)
 
-*M4*. *[Sequential Phragm\'en Guarantees 2-Approximate Core Stability](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7435181)*  
-with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage) (waiting for Arxiv)
+*M4*. *[Sequential Phragm\'en Guarantees 2-Approximate Core Stability](https://arxiv.org/abs/2609.29646)*  
+with [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)
 
 *M3*. *[Randomized Strategyproof Facility Location: Two Facilities and Beyond](https://arxiv.org/abs/2608.22484)*  
 with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)  
 
 *M2*. *[Improved Metric Distortion Bounds for Deterministic Weighted-Tournament Voting Rules](https://arxiv.org/abs/2608.15247)*  
-with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)  
+with [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)  
 
 *M1*. *[Mechanism Design for Locating a Bridge Between Regions with Prelocated Facilities](https://arxiv.org/abs/2607.04309)*  
   Authors (non-alphabetical order): Genjie Qin, Chenhao Wang, Jianan Lin, Qizhi Fang, and Wenjing Liu  
