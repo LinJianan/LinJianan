@@ -78,6 +78,10 @@ with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https
 
 #### Conferences
 
+*C14*. *Learning-Augmented Strategyproof Mechanisms for Two-Facility Location*  
+  with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)  
+  *In [ICLR 2027](https://iclr.cc/Conferences/2027/index.html)*
+
 *C13*. *Learning-Augmented Strategyproof Mechanisms for Hybrid and Obnoxious Facility Location Problems*  
   with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)  
   *In [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/)*
