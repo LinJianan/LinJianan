@@ -95,11 +95,11 @@ with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https
   *In [AAMAS 2027](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)*
 
 *C17*. *Strategyproof Two-Facility Location with $L_p$-Norm Social Cost*  
-  with [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage) and Shuxian Niu
+  with [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage) and Shuxian Niu  
   *In [AAMAS 2027](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)*
 
 *C16*. *Learning-Augmented Mechanism Design for Facility Location: Maximizing Minimum Utility*  
-  with [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage) and Fenglin Yi
+  with [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage) and Fenglin Yi  
   *In [AAMAS 2027](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)*
 
 *C15*. *Strategyproof Mechanisms for Connecting Impassable Regions*  
