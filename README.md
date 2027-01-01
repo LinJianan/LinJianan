@@ -78,6 +78,34 @@ with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https
 
 #### Conferences
 
+*C21*. *Learning-Augmented Procurement of Complementary Services under Forecast Error*  
+  with Hao Yin (殷豪)  
+  *In [AAMAS 2027](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)*
+
+*C20*. *Truthful Scheduling under $L_p$-Norm Objectives*  
+  with Hao Yin (殷豪)  
+  *In [AAMAS 2027](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)*
+
+*C19*. *Tighter Bounds for Randomized Strategyproof Obnoxious Facility Location*  
+  with Hao Yin (殷豪)  
+  *In [AAMAS 2027](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)*
+
+*C18*. *Tight Approximation Bounds for Coordinate-Wise Median in Facility Location*  
+  with Hao Yin (殷豪)  
+  *In [AAMAS 2027](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)*
+
+*C17*. *Strategyproof Two-Facility Location with $L_p$-Norm Social Cost*  
+  with [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage) and Shuxian Niu
+  *In [AAMAS 2027](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)*
+
+*C16*. *Learning-Augmented Mechanism Design for Facility Location: Maximizing Minimum Utility*  
+  with [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage) and Fenglin Yi
+  *In [AAMAS 2027](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)*
+
+*C15*. *Strategyproof Mechanisms for Connecting Impassable Regions*  
+  with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)  
+  *In [AAMAS 2027](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)*
+
 *C14*. *Learning-Augmented Strategyproof Mechanisms for Two-Facility Location*  
   with [Hau Chan](http://cse.unl.edu/~hchan/) and [Chenhao Wang (王晨豪)](https://chenhwang4.github.io/homepage)  
   *In [ICLR 2027](https://iclr.cc/Conferences/2027/index.html)*
